@@ -12,6 +12,20 @@ Za svaki algoritam potrebno je ispisati i vrijeme potrebno se sortira niz.*/
 #include <string.h>
 #include <time.h>
 
+/*#ifdef _WIN32
+#include <windows.h>
+
+static double get_time_ms(void) {
+    return (double)GetTickCount64();
+}
+#else
+static double get_time_ms(void) {
+    struct timespec ts;
+    clock_gettime(CLOCK_MONOTONIC, &ts);                                             ALTERNATIVNA VERZIJA RACUNANJA VRIMENA ZA WINDOWSE
+    return (double)ts.tv_sec * 1000.0 + (double)ts.tv_nsec / 1000000.0;
+}
+#endif*/
+
 //Funkcija za provjeru tickratea (radin na linuxu i ne mogu koristit <windows.h>)
 
 static double get_time_ms(void) {
