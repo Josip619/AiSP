@@ -12,7 +12,7 @@ Za svaki algoritam potrebno je ispisati i vrijeme potrebno se sortira niz.*/
 #include <string.h>
 #include <time.h>
 
-//Funkcija za provjeru tikratea (radin na linuxu i ne mogu koristit <windows.h>)
+//Funkcija za provjeru tickratea (radin na linuxu i ne mogu koristit <windows.h>)
 
 static double get_time_ms(void) {
      struct timespec ts;
