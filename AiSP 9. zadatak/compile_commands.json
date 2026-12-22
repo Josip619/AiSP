@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/josip/CLionProjects/AiSP 9. zadatak/cmake-build-debug",
+  "command": "/usr/bin/cc -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles/AiSP_9__zadatak.dir/main.c.o -c \"/home/josip/CLionProjects/AiSP 9. zadatak/main.c\"",
+  "file": "/home/josip/CLionProjects/AiSP 9. zadatak/main.c",
+  "output": "/home/josip/CLionProjects/AiSP 9. zadatak/cmake-build-debug/CMakeFiles/AiSP_9__zadatak.dir/main.c.o"
+}
+]
